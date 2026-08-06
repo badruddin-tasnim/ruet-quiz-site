@@ -1,0 +1,38 @@
+[
+    {
+        "course": "Software Engineering",
+        "question": "Which of the following is not a phase of the Software Development Life Cycle (SDLC)?",
+        "options": ["Requirement Gathering", "System Design", "Hardware Manufacturing", "Testing"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Software Engineering",
+        "question": "What does SRS stand for in Software Engineering?",
+        "options": ["Software Requirement Specification", "System Requirement Specification", "Software Reliable System", "System Reliable Software"],
+        "correctIndex": 0
+    },
+    {
+        "course": "Digital Signal Processing",
+        "question": "According to the Nyquist theorem, the sampling frequency must be at least:",
+        "options": ["Half of the highest frequency component", "Equal to the highest frequency component", "Twice the highest frequency component", "Four times the highest frequency component"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Digital Signal Processing",
+        "question": "Which transform is typically used to convert a discrete-time signal into the frequency domain?",
+        "options": ["Laplace Transform", "Z-Transform", "Discrete Fourier Transform (DFT)", "Continuous Fourier Transform"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Data Communication",
+        "question": "Which layer of the OSI model is responsible for reliable end-to-end data delivery?",
+        "options": ["Physical Layer", "Data Link Layer", "Network Layer", "Transport Layer"],
+        "correctIndex": 3
+    },
+    {
+        "course": "Data Communication",
+        "question": "What is the standard protocol used for sending emails?",
+        "options": ["HTTP", "FTP", "SMTP", "SNMP"],
+        "correctIndex": 2
+    }
+]
