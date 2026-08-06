@@ -34,5 +34,12 @@
         "question": "What is the standard protocol used for sending emails?",
         "options": ["HTTP", "FTP", "SMTP", "SNMP"],
         "correctIndex": 2
+    },
+
+    {
+        "course": "Software Engineering",
+        "question": "Git Updates are stored in which of the following?",
+        "options": ["Repository", "Branch", "Commit", "Stage"],
+        "correctIndex": 0
     }
 ]
