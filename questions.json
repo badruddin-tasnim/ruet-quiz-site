@@ -58,5 +58,11 @@
         "question": "Which topology requires a central controller or hub?",
         "options": ["Mesh", "Star", "Bus", "Ring"],
         "correctIndex": 1
+    },
+    {
+        "course": "Software Engineering",
+        "question": "Git Updates are stored in which of the following?",
+        "options": ["Repository", "Branch", "Commit", "Stage"],
+        "correctIndex": 0
     }
 ]
