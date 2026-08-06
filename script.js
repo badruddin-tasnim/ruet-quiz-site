@@ -31,6 +31,8 @@ fetch('questions.json')
     .then(data => {
         questions = data;
         totalQSpan.textContent = questions.length;
+        const outOfTotal = document.getElementById('out-of-total');
+        if (outOfTotal) outOfTotal.textContent = '/ ' + questions.length;
     })
     .catch(error => {
         console.error('Error loading questions:', error);
