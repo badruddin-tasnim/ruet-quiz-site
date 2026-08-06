@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUET CSE Quiz</title>
+    <meta name="description" content="A simple quiz app for RUET students on SE, DSP, and Data Comm.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="quiz-glass-card" id="quiz-card">
+            
+            <!-- Start Screen -->
+            <div id="start-screen" class="screen active">
+                <h1>RUET Course Quiz</h1>
+                <p>Test your knowledge on Software Engineering, DSP, and Data Communication.</p>
+                <button id="start-btn" class="primary-btn">Start Quiz</button>
+            </div>
+
+            <!-- Question Screen -->
+            <div id="question-screen" class="screen">
+                <div class="header">
+                    <span class="course-badge" id="course-badge">Course</span>
+                    <span class="question-tracker">Question <span id="current-q">1</span>/<span id="total-q">6</span></span>
+                </div>
+                <h2 id="question-text">Question goes here</h2>
+                <div class="options-container" id="options-container">
+                    <!-- Options will be injected here -->
+                </div>
+                <button id="next-btn" class="primary-btn hidden">Next</button>
+            </div>
+
+            <!-- Result Screen -->
+            <div id="result-screen" class="screen">
+                <h1>Quiz Completed!</h1>
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="out-of">/ 6</span>
+                </div>
+                <p id="feedback-msg">Great job!</p>
+                <button id="restart-btn" class="primary-btn">Restart Quiz</button>
+            </div>
+
+        </div>
+
+        <!-- Popup for Right/Wrong Answer -->
+        <div id="feedback-popup" class="popup">
+            <div class="popup-content">
+                <div id="popup-icon" class="popup-icon"></div>
+                <h3 id="popup-text">Correct!</h3>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
