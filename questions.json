@@ -13,7 +13,7 @@
     },
     {
         "course": "Digital Signal Processing",
-        "question": "According to the Nyquist theorem, the sampling frequency must be at least:",
+        "question": "According, to the Nyquist theorem, the sampling frequency must be at least:",
         "options": ["Half of the highest frequency component", "Equal to the highest frequency component", "Twice the highest frequency component", "Four times the highest frequency component"],
         "correctIndex": 2
     },
