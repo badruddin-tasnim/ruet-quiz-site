@@ -1,0 +1,62 @@
+[
+    {
+        "course": "Software Engineering",
+        "question": "Which of the following is not a phase of the Software Development Life Cycle (SDLC)?",
+        "options": ["Requirement Gathering", "System Design", "Hardware Manufacturing", "Testing"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Software Engineering",
+        "question": "What does SRS stand for in Software Engineering?",
+        "options": ["Software Requirement Specification", "System Requirement Specification", "Software Reliable System", "System Reliable Software"],
+        "correctIndex": 0
+    },
+    {
+        "course": "Digital Signal Processing",
+        "question": "According to the Nyquist theorem, the sampling frequency must be at least:",
+        "options": ["Half of the highest frequency component", "Equal to the highest frequency component", "Twice the highest frequency component", "Four times the highest frequency component"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Digital Signal Processing",
+        "question": "Which transform is typically used to convert a discrete-time signal into the frequency domain?",
+        "options": ["Laplace Transform", "Z-Transform", "Discrete Fourier Transform (DFT)", "Continuous Fourier Transform"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Data Communication",
+        "question": "Which layer of the OSI model is responsible for reliable end-to-end data delivery?",
+        "options": ["Physical Layer", "Data Link Layer", "Network Layer", "Transport Layer"],
+        "correctIndex": 3
+    },
+    {
+        "course": "Data Communication",
+        "question": "What is the standard protocol used for sending emails?",
+        "options": ["HTTP", "FTP", "SMTP", "SNMP"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Software Engineering",
+        "question": "Which design pattern is used to restrict the instantiation of a class to one single instance?",
+        "options": ["Factory Method", "Observer", "Singleton", "Decorator"],
+        "correctIndex": 2
+    },
+    {
+        "course": "Digital Signal Processing",
+        "question": "What is the primary purpose of a Fast Fourier Transform (FFT)?",
+        "options": ["To filter out noise from a signal", "To efficiently compute the Discrete Fourier Transform (DFT)", "To convert analog signals to digital", "To amplify low-frequency signals"],
+        "correctIndex": 1
+    },
+    {
+        "course": "Data Communication",
+        "question": "What is the size of an IPv4 address?",
+        "options": ["16 bits", "32 bits", "64 bits", "128 bits"],
+        "correctIndex": 1
+    },
+    {
+        "course": "Data Communication",
+        "question": "Which topology requires a central controller or hub?",
+        "options": ["Mesh", "Star", "Bus", "Ring"],
+        "correctIndex": 1
+    }
+]
