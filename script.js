@@ -25,7 +25,7 @@ const scoreCircle = document.querySelector('.score-circle');
 const popup = document.getElementById('feedback-popup');
 const popupText = document.getElementById('popup-text');
 
-// Initialize and Fetch
+
 fetch('questions.json')
     .then(response => response.json())
     .then(data => {
